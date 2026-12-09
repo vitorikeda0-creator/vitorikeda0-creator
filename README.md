@@ -19,7 +19,7 @@ Desenvolvi e apresentei um laboratório de operações de segurança como projet
 - **Painel** em React e TypeScript, com seis módulos que incluem visão de alertas, inventário, topologia e investigações.
 
 <p align="center">
-  <a href="https://nexus-soc-three.vercel.app/">
+  <a href="https://projeto-soc-nexus.vercel.app/">
     <img src="https://raw.githubusercontent.com/vitorikeda0-creator/nexus-soc/main/docs/screenshots/nexus-soc-screenshots/overview.png" alt="NEXUS SOC — Dashboard em modo demonstração" width="100%" />
   </a>
 </p>
@@ -29,7 +29,7 @@ Desenvolvi e apresentei um laboratório de operações de segurança como projet
 </p>
 
 <p align="center">
-  <a href="https://nexus-soc-three.vercel.app/"><strong>Acessar demonstração interativa</strong></a>
+  <a href="https://projeto-soc-nexus.vercel.app/"><strong>Acessar demonstração interativa</strong></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/vitorikeda0-creator/nexus-soc"><strong>Código e documentação técnica</strong></a>
 </p>
