@@ -10,7 +10,7 @@
 
 Sou estudante de Segurança Cibernética no SENAC, com formação em suporte técnico pelo SENAI. Trabalhei como aprendiz de TI em um hospital, prestando suporte a usuários, estações Windows e sistemas internos. Tenho interesse em segurança defensiva, análise de eventos e infraestrutura de TI.
 
-## NEXUS SOC
+## Projeto em destaque — NEXUS SOC
 
 Desenvolvi e apresentei um laboratório de operações de segurança como projeto integrador do SENAC. Montei o ambiente com quatro máquinas virtuais, configurei o Active Directory e acompanhei três agentes no Wazuh.
 
@@ -18,7 +18,23 @@ Desenvolvi e apresentei um laboratório de operações de segurança como projet
 - **Infraestrutura** com Windows Server, estações Windows e topologia documentada no Cisco Packet Tracer.
 - **Painel** em React e TypeScript, com seis módulos que incluem visão de alertas, inventário, topologia e investigações.
 
-A versão de portfólio está em preparação para publicação e usa dados demonstrativos.
+<p align="center">
+  <a href="https://nexus-soc-three.vercel.app/">
+    <img src="https://raw.githubusercontent.com/vitorikeda0-creator/nexus-soc/main/docs/screenshots/nexus-soc-screenshots/overview.png" alt="NEXUS SOC — Dashboard em modo demonstração" width="100%" />
+  </a>
+</p>
+
+<p align="center">
+  <strong>4 máquinas virtuais no laboratório original · 3 agentes Wazuh · 6 módulos</strong>
+</p>
+
+<p align="center">
+  <a href="https://nexus-soc-three.vercel.app/"><strong>Acessar demonstração interativa</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/vitorikeda0-creator/nexus-soc"><strong>Código e documentação técnica</strong></a>
+</p>
+
+A versão pública funciona de forma independente do laboratório original, com dados sintéticos identificados como demonstrativos. Não realiza monitoramento ao vivo.
 
 ## Competências
 
